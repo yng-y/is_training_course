@@ -1,0 +1,4 @@
+orange 80 red
+banana 120 yellow
+orange 80 red
+cherry 150 red

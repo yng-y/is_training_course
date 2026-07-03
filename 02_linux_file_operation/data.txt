@@ -1,0 +1,4 @@
+apple 80 red
+banana 120 yellow
+apple 80 red
+cherry 150 red
