@@ -11,14 +11,14 @@ $ echo "This is a command for practice"
 This is a command for practice
 ```
 
-`echo "This is a very very long command for practice" `
-- 自分で打つ
-`echo "This is yet another very very long command for practice"`
-- １つ上との変更点は a -> yet another の部分である
-- そのため、文頭から３単語後ろまで行って書き換える
-`echo "This is a command for practice"`
-- ２つ上との変更点は very very long が消えたことである。
-- 文末から３単語前に行き、３単語消去する
+- `echo "This is a very very long command for practice" `
+    - 自分で打つ
+- `echo "This is yet another very very long command for practice"`
+    - １つ上との変更点は a -> yet another の部分である
+    - そのため、文頭から３単語後ろまで行って書き換える
+- `echo "This is a command for practice"`
+    - ２つ上との変更点は very very long が消えたことである。
+    - 文末から３単語前に行き、３単語消去する
 
 ## 課題2: 環境変数
 1. bash コマンドのファイル名を確認してください。
@@ -59,14 +59,14 @@ $ cd /no/such/dir
 ```
 - 一行づつ出力と説明を書く
 
-`ls: cannot access 'no_such_file.txt': No such file or directory`
-- 'no_such_file.txt'というファイルが存在しない
+- `ls: cannot access 'no_such_file.txt': No such file or directory`
+    - 'no_such_file.txt'というファイルが存在しない
 
-`not_a_real_command: command not found`
-- このようなコマンドが存在しない
+- `not_a_real_command: command not found`
+    - このようなコマンドが存在しない
 
-`rm: missing operand`
-- 引数を間違えている
+- `rm: missing operand`
+    - 引数を間違えている
 
-`bash: cd: /no/such/dir: No such file or directory`
-- /no/such/dir というファイルやディレクトリは存在しない
+- `bash: cd: /no/such/dir: No such file or directory`
+    - /no/such/dir というファイルやディレクトリは存在しない
